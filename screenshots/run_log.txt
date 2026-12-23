@@ -1,0 +1,22 @@
+Performing Streamed Install
+Success
+
+shot 1_posts | ['Posts', '1\nsunt aut facere repellat provident occ', '2\nqui est esse\nest rerum tempore vitae\ns', '3\nea molestias quasi exercitationem repe', '4\neum et est occaecati\nullam et saepe re', '5\nnesciunt quas odio\nrepudiandae veniam ', '6\ndolorem eum magni eos aperiam quia\nut ', '7\nmagnam facilis autem\ndolore placeat qu', '8\ndolorem dolore est ipsam\ndignissimos a', '9\nnesciunt iure omnis dolorem tempora et']
+shot 4_empty | ['Back', 'Favorites', 'No favorites yet']
+stars [[870, 338, 996, 464], [870, 590, 996, 716], [870, 842, 996, 968]]
+shot 2_favorite_star | ['Posts', '1\nsunt aut facere repellat provident occ', '2\nqui est esse\nest rerum tempore vitae\ns', '3\nea molestias quasi exercitationem repe', '4\neum et est occaecati\nullam et saepe re', '5\nnesciunt quas odio\nrepudiandae veniam ', '6\ndolorem eum magni eos aperiam quia\nut ', '7\nmagnam facilis autem\ndolore placeat qu', '8\ndolorem dolore est ipsam\ndignissimos a', '9\nnesciunt iure omnis dolorem tempora et']
+shot 3_favorites | ['Back', 'Favorites', '1\nsunt aut facere repellat provident occ', '2\nqui est esse\nest rerum tempore vitae\ns', '3\nea molestias quasi exercitationem repe']
+--------- beginning of main
+12-23 17:35:33.625  3504  3648 I flutter : The Dart VM service is listening on http://127.0.0.1:44897/y--S3igfgSw=/
+12-23 17:35:39.043  3504  3636 I flutter : Loaded from API and cached to Hive: 100
+
+airplane  1
+
+shot 5_offline_posts | ['Posts', '1\nsunt aut facere repellat provident occ', '2\nqui est esse\nest rerum tempore vitae\ns', '3\nea molestias quasi exercitationem repe', '4\neum et est occaecati\nullam et saepe re', '5\nnesciunt quas odio\nrepudiandae veniam ', '6\ndolorem eum magni eos aperiam quia\nut ', '7\nmagnam facilis autem\ndolore placeat qu', '8\ndolorem dolore est ipsam\ndignissimos a', '9\nnesciunt iure omnis dolorem tempora et']
+shot 6_offline_favorites | ['Back', 'Favorites', '1\nsunt aut facere repellat provident occ', '2\nqui est esse\nest rerum tempore vitae\ns', '3\nea molestias quasi exercitationem repe']
+--------- beginning of main
+12-23 17:36:48.458  6451  6528 I flutter : The Dart VM service is listening on http://127.0.0.1:42557/zRO4XQvFxE4=/
+12-23 17:36:51.003  6451  6486 I flutter : API Failed, reason: ClientException with SocketException: Failed host lookup: 'jsonplaceholder.typicode.com' (OS Error: No address associated with hostname, errno = 7), uri=https://jsonplaceholder.typicode.com/posts
+12-23 17:36:51.003  6451  6486 I flutter : Loaded from Hive offline: 100
+
+ALL DONE
