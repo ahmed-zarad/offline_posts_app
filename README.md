@@ -14,6 +14,8 @@ A Flutter app that loads posts from the [JSONPlaceholder API](https://jsonplaceh
 
 ## Screenshots
 
+Taken on an Android 13 emulator. The last two were taken after closing the app, turning on airplane mode, and opening it again.
+
 | Posts list | Post marked as favorite |
 |---|---|
 | ![Posts list](screenshots/1_posts.png) | ![Favorite star](screenshots/2_favorite_star.png) |
@@ -51,9 +53,18 @@ lib/
 
 ## How to run
 
+The platform folders are not in the repository, so create them first:
+
 ```
+flutter create --platforms=android --project-name offline_posts_app .
 flutter pub get
 flutter run
+```
+
+To run the favorites tests:
+
+```
+flutter test test/favorites_service_test.dart
 ```
 
 To regenerate the Hive adapter after changing the model:
